@@ -53,7 +53,7 @@ My recent work includes TVSim, an event-driven cycle-level simulator for text-to
 
 **Journal of Systems Architecture (JSA)**, vol. 182, 2027.
 
-- This paper presents TVSim, an event-driven cycle-level simulator for text-to-video diffusion transformer inference accelerators. It models compute, DMA, SRAM, and external-memory contention under a uniform Accepted/Retry contract, supports branch-local Cache-DiT feature reuse and deterministic replay, and is validated against SCALE-Sim, Ramulator, CACTI, FPGA board measurements (1.97% MAPE), and 1000-step RTL replay.
+- TVSim models compute, DMA, SRAM, and external-memory contention under a uniform Accepted/Retry contract, supporting branch-local Cache-DiT feature reuse and deterministic replay with outside simulation tools already verified.
 
 </div>
 </div>
@@ -67,7 +67,7 @@ My recent work includes TVSim, an event-driven cycle-level simulator for text-to
 
 (under review) **Journal of Systems Architecture**, 2027.
 
-- This paper proposes VeST, a thermal-aware simulation and vertical design space exploration framework for 3D memory-stacked edge accelerators with prefill/decode-disaggregated cores. It models local-memory and vertical-link contention, groups decode across concurrent streams to share weight transfers, and uses power traces to guide core placement under area and temperature limits.
+- VeST is a thermal-aware simulation and vertical design space exploration framework for 3D memory-stacked edge accelerators with prefill/decode-disaggregated cores.
 
 </div>
 </div>
