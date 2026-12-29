@@ -277,6 +277,6 @@ Ke Li, Xiwei Fang , **Yunhao Ma**, Wenyue Zhang , Pingcheng Dong, Zhuoyu Chen , 
 
 # 🏠 Internships
 
-- *2026.12 - Present*, ByteDance, Shenzen, China, AI Chip Hardware Accelerator Toolchain Software Intern.
+- *2026.12 - Present*, ByteDance, Shenzhen, China, AI Chip Hardware Accelerator Toolchain Software Intern.
 - *2026.06 - 2026.10*, Reexen Technology, Shenzhen, China, AI Chip Architecture and Performance Optimization Intern.
 - 2023.05 - 2023.08, future vison, China.
