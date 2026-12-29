@@ -24,25 +24,25 @@ My research focuses on **AI accelerator architecture**, **cycle-level performanc
 My recent work includes TVSim, an event-driven cycle-level simulator for text-to-video diffusion transformer inference accelerators (Journal of Systems Architecture, 2027), and VeST, a thermal-aware simulation framework for 3D memory-stacked edge accelerators (under review). Before and during my Ph.D. study, I also worked on several hardware-oriented AI computing projects, including FPGA-based Spiking Transformer training accelerators, many-core SNN training architectures, floating-point arithmetic IP design, and a 28 nm stereo depth co-processor ASIC.
 
 # 📖 Educations
+
 - IELTS: 7.0, with 7.5 in reading, 7.5 in listening, 6.5 in speaking and 6 in writing.
 - *2023.09 - Present*, Ph.D. Student, Microelectronics Science and Engineering, Southern University of Science and Technology and Pengcheng Laboratory.
 - *2019.09 - 2023.06*, B.Eng., Microelectronics Science and Engineering, Southern University of Science and Technology. GPA: 3.7 / 4.0.
 
-
 # 🔥 News
 
 - *2026*: &nbsp; Started an internship at ByteDance as an AI chip hardware accelerator toolchain software intern.
-- *2026*: &nbsp; 🎉 One Co-first-author paper accepted as a poster at **IEEE ISCAS 2027** on communication-aware placement optimization for many-core SNN training.
-- *2026*: &nbsp; 🔥 One first-author paper published in **Journal of Systems Architecture** on TVSim, an event-driven simulator for text-to-video diffusion transformer inference accelerators.
-- *2026*: &nbsp; One first-author paper is under review at **Journal of Systems Architecture** on thermal-aware simulation and vertical design space exploration of 3D memory-stacked edge accelerators.
+- *2026*: &nbsp; 🎉 One Co-first-author paper accepted as a poster at **IEEE ISCAS 2027 (CCF-B)** on communication-aware placement optimization for many-core SNN training.
+- *2026*: &nbsp; 🔥 One first-author paper published in **Journal of Systems Architecture (CCF-B)** on TVSim, an event-driven simulator for text-to-video diffusion transformer inference accelerators.
+- *2026*: &nbsp; One first-author paper is under review at **Journal of Systems Architecture (CCF-B)** on thermal-aware simulation and vertical design space exploration of 3D memory-stacked edge accelerators.
 - *2026*: &nbsp; 🔥 One co-author paper published in **Nature Communications** on SNN training architecture on five FPGAs for federated learning.
 - *2026*: &nbsp; 🎉 One first-author paper accepted by **IEEE NEWCAS 2026** on simulation-guided SNN training co-design with FPGA prototyping.
 - *2026*: &nbsp; 🔥 One first-author paper published in **Microelectronics Journal** on spike-aware training architecture for Spiking Transformers.
 - *2025*: &nbsp; 🎉 One first-author paper accepted by **IEEE SOCC 2025** on simulation and dataflow optimization for spike-driven Transformer systems.
 - *2025*: &nbsp; 🎉 One first-author paper accepted by **IEEE ICTA 2025** on reusable floating-point fused-multiply-add processor design.
-- *2024*: &nbsp; 🔥 One co-authored paper published in **IEEE TCAS-I** based on a 28 nm stereo depth co-processor ASIC project with the taped-out chip.
+- *2024*: &nbsp; 🔥 One co-authored paper published in **IEEE TCAS-I (CCF-C)** based on a 28 nm stereo depth co-processor ASIC project with the taped-out chip.
 
-# 📝 Main Publications 
+# 📝 Main Publications
 
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">JSA 2027</div><img src='images/jsa2027.png' alt="TVSim" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
@@ -65,7 +65,7 @@ My recent work includes TVSim, an event-driven cycle-level simulator for text-to
 
 **Yunhao Ma**, Yanyu Lin, Xueke Zhu, Wanyi Jia, Wanting Wen, Boyang Ma, Xiang Li, Yonghong Tian, Huihui Zhou, Fengwei An
 
-(under review) **Journal of Systems Architecture**, 2026.
+(under review) **Journal of Systems Architecture**, 2027.
 
 - This paper proposes VeST, a thermal-aware simulation and vertical design space exploration framework for 3D memory-stacked edge accelerators with prefill/decode-disaggregated cores. It models local-memory and vertical-link contention, groups decode across concurrent streams to share weight transfers, and uses power traces to guide core placement under area and temperature limits.
 
@@ -77,9 +77,9 @@ My recent work includes TVSim, an event-driven cycle-level simulator for text-to
 
 [Communication-Aware Placement Optimization for Many-Core SNN Training via Graph-based Reinforcement Learning](#)
 
-**Yunhao Ma**, Wanting Wen, Yanyu Lin, Wenjie Lin, Wenxiang Cheng, Boyang Ma, Xiang Li, Wanyi Jia, Zhengyu Ma, Fengwei An, Xueke Zhu, Yonghong Tian, Huihui Zhou
+Wanting Wen, **Yunhao Ma**, Boyang Ma, Lie Lai, Wanyi Jia, Fengwei An, Yonghong Tian, Huihui Zhou
 
-(poster) **IEEE International Symposium on Circuits and Systems**, 2027.
+(Co-first-author) **IEEE International Symposium on Circuits and Systems**, 2027.
 
 - This paper optimizes logical-to-physical placement for many-core SNN training systems using graph-based reinforcement learning to reduce NoC communication cost, hop distance, and traffic hotspots.
 
@@ -198,7 +198,6 @@ Ke Li, Xiwei Fang , **Yunhao Ma**, Wenyue Zhang , Pingcheng Dong, Zhuoyu Chen , 
 </div>
 </div>
 
-
 <div class='paper-box'><div class='paper-box-image'><div><div class="badge">APCCAS 2022</div><img src='images/apccas2022.png' alt="Subpixel" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
@@ -213,29 +212,27 @@ Ke Li, Xiwei Fang , **Yunhao Ma**, Wenyue Zhang , Pingcheng Dong, Zhuoyu Chen , 
 </div>
 </div>
 
-# 📝 Collaborative Publications 
+# 📝 Collaborative Publications
 
-- [A High-Performance Hybrid Division Algorithm: Combining Additive Iteration, Multiplicative Lookup, and Precision Compensation on FPGA](https://ieeexplore.ieee.org/document/11376869), **IEEE International Conference on Electron Devices and Applications**, 2025, **5th author**.  
-
-- [Real-Time_FPGA-Based_Binocular_Stereo_Vision_System_with_Semi-Global_Matching_Algorithm](https://ieeexplore.ieee.org/document/9739626), **IEEE International System-on-Chip Conference**, 2021, **5th author**.  
+- [A High-Performance Hybrid Division Algorithm: Combining Additive Iteration, Multiplicative Lookup, and Precision Compensation on FPGA](https://ieeexplore.ieee.org/document/11376869), **IEEE International Conference on Electron Devices and Applications**, 2025, **5th author**.
+- [Real-Time_FPGA-Based_Binocular_Stereo_Vision_System_with_Semi-Global_Matching_Algorithm](https://ieeexplore.ieee.org/document/9739626), **IEEE International System-on-Chip Conference**, 2021, **5th author**.
 
 # 🔬 Research Projects
 
-## TVSim: Event-Driven Cycle-Level Simulation for Video Generation Accelerators
-- *2026.05-present*
-- Built an event-driven cycle-level simulator for text-to-video diffusion transformer (DiT) inference accelerators, separating an immutable workload version representation from dynamic execution state.
-- Modeled compute, DMA, SRAM, and external-memory contention under a uniform Accepted/Retry contract, preserving branch-local Cache-DiT feature reuse and deterministic replay.
-- Calibrated tensor, DRAM, and on-chip memory timing against SCALE-Sim, Ramulator, and CACTI, and validated the full-event replay against FPGA board measurements (1.97% MAPE) and 1000-step RTL differential replay (0.041% error).
-- Evaluated 3D high-bandwidth flash (HBF) weight placement for co-residing Wan2.1-1.3B and 14B models on a modeled 7 nm ASIC.
+## 3D Memory-Stacked AI Accelerator Simulation and Design Space Exploration
 
-## VeST: Thermal-Aware Simulation and DSE for 3D Memory-Stacked Edge Accelerators
-- *2026*
-- Developed a thermal-aware simulation and vertical design space exploration framework for LLM inference accelerators with 3D DRAM stacking and prefill/decode-disaggregated cores.
-- Modeled local-memory and vertical-link contention, and grouped decode across concurrent streams to share weight transfers.
-- Used power traces to evaluate core placement and prune designs exceeding area and temperature limits.
-- Compared simulated throughput, TTFT, TPOT, and energy per output token against GPU measurements with vLLM.
+- *2026.05 – Present*
+- Developed an event-driven, cycle-level simulator for DiT and LLM inference accelerators, modeling
+  compute, memory hierarchy, and resource contention.
+- Calibrated architectural models against SCALE-Sim, Ramulator, and CACTI, achieving 1.97% MAPE against
+  FPGA measurements and 0.041% aggregate timing error against RTL replay.
+- Explored 3D HBF/DRAM memory architectures and prefill/decode disaggregation through thermal-aware
+  design space exploration under area, bandwidth, and power constraints.
+- Evaluated inference latency, throughput, and energy efficiency across diverse workloads, benchmarking
+  simulation projections against GPU measurements using vLLM.
 
 ## Spiking Transformer Training Accelerator and Simulator
+
 - *2024.12 - 2026.02*
 - Proposed a spike-aware training architecture and a software-hardware co-design simulator for Spiking Transformers.
 - Covered key operators including matrix multiplication, batch normalization, leaky integrate-and-fire neurons, and residual connections.
@@ -243,16 +240,19 @@ Ke Li, Xiwei Fang , **Yunhao Ma**, Wenyue Zhang , Pingcheng Dong, Zhuoyu Chen , 
 - Validated key components through Verilog/HLS-based FPGA synthesis and implementation.
 
 ## Many-Core CSNN Training Accelerator Architecture
+
 - *2023.12 - 2025.11*
 - Participated in the design and implementation of array engines and spike-delivery operators for multi-core CSNN training.
 - Focused on floating-point spike-based computation, DRAM traffic reduction, and training-phase mapping on FPGA and many-core architectures.
 
 ## Floating-Point Arithmetic IP Design
+
 - *2023.04 - 2025.02*
 - Designed floating-point multiplier, adder, comparator, and fused-multiply-add IPs using Verilog.
 - Evaluated resource overhead, pipeline structure, and synthesis frequency against Xilinx Vivado floating-point IPs.
 
 ## Stereo Depth Co-Processor ASIC Design
+
 - *2021.08 - 2023.04*
 - Worked on a 28 nm CMOS ASIC for pixel-level Semi-Global Matching.
 - Completed DC synthesis, sub-module APR, PrimeTime timing analysis, and Calibre LVS/DRC verification.
@@ -279,4 +279,4 @@ Ke Li, Xiwei Fang , **Yunhao Ma**, Wenyue Zhang , Pingcheng Dong, Zhuoyu Chen , 
 
 - *2026.12 - Present*, ByteDance, Shenzhen, China, AI Chip Hardware Accelerator Toolchain Software Intern.
 - *2026.06 - 2026.10*, Reexen Technology, Shenzhen, China, AI Chip Architecture and Performance Optimization Intern.
-- 2023.05 - 2023.08, future vison, China.
+- 2023.05 - 2023.08, Future Vison, Shenzhen, China.
