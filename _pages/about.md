@@ -19,9 +19,9 @@ redirect_from:
 
 I am a Ph.D. student in Integrated Circuit Science and Engineering at Southern University of Science and Technology, jointly trained with Peng Cheng Laboratory. I received my B.Eng. degree in Microelectronics Science and Engineering from Southern University of Science and Technology.
 
-My research focuses on **AI acceleration**, **neuromorphic computing**, **spiking neural network training**, **NPU operator optimization**, and **hardware-software co-design** for efficient deep learning systems. I am particularly interested in spike-aware training accelerators, Spiking Transformers, many-core neuromorphic systems, sparse attention operators, and energy-efficient AI computing across FPGA, ASIC, and commercial NPUs.
+My research focuses on **AI accelerator architecture**, **cycle-level performance modeling and simulation**, **design space exploration**, and **hardware-software co-design** for efficient deep learning inference and training. I am particularly interested in event-driven simulation of video-generation diffusion transformer accelerators, thermal-aware design space exploration for 3D memory-stacked LLM inference accelerators, and energy-efficient AI computing across FPGA, ASIC, and GPU platforms. My earlier work focused on spike-aware training accelerators, Spiking Transformers, and many-core neuromorphic systems.
 
-Before and during my Ph.D. study, I worked on several hardware-oriented AI computing projects, including FPGA-based Spiking Transformer training accelerators, many-core SNN training architectures, floating-point arithmetic IP design, and a 28 nm stereo depth co-processor ASIC.
+My recent work includes TVSim, an event-driven cycle-level simulator for text-to-video diffusion transformer inference accelerators (Journal of Systems Architecture, 2027), and VeST, a thermal-aware simulation framework for 3D memory-stacked edge accelerators (under review). Before and during my Ph.D. study, I also worked on several hardware-oriented AI computing projects, including FPGA-based Spiking Transformer training accelerators, many-core SNN training architectures, floating-point arithmetic IP design, and a 28 nm stereo depth co-processor ASIC.
 
 # 📖 Educations
 - IELTS: 7.0, with 7.5 in reading, 7.5 in listening, 6.5 in speaking and 6 in writing.
@@ -31,8 +31,10 @@ Before and during my Ph.D. study, I worked on several hardware-oriented AI compu
 
 # 🔥 News
 
-- *2026*: &nbsp; Started research on sparse operator optimization for large-model inference on Huawei Ascend NPUs.
-- *2026*: &nbsp; 🎉 One first-author paper is under review at **MCSoC 2026** on communication-aware placement optimization for many-core SNN training.
+- *2026*: &nbsp; Started an internship at ByteDance as an AI chip hardware accelerator toolchain software intern.
+- *2026*: &nbsp; 🎉 One Co-first-author paper accepted as a poster at **IEEE ISCAS 2027** on communication-aware placement optimization for many-core SNN training.
+- *2026*: &nbsp; 🔥 One first-author paper published in **Journal of Systems Architecture** on TVSim, an event-driven simulator for text-to-video diffusion transformer inference accelerators.
+- *2026*: &nbsp; One first-author paper is under review at **Journal of Systems Architecture** on thermal-aware simulation and vertical design space exploration of 3D memory-stacked edge accelerators.
 - *2026*: &nbsp; 🔥 One co-author paper published in **Nature Communications** on SNN training architecture on five FPGAs for federated learning.
 - *2026*: &nbsp; 🎉 One first-author paper accepted by **IEEE NEWCAS 2026** on simulation-guided SNN training co-design with FPGA prototyping.
 - *2026*: &nbsp; 🔥 One first-author paper published in **Microelectronics Journal** on spike-aware training architecture for Spiking Transformers.
@@ -42,14 +44,42 @@ Before and during my Ph.D. study, I worked on several hardware-oriented AI compu
 
 # 📝 Main Publications 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">MCSoC 2026</div><img src='images/mcsoc2026.png' alt="Many-Core SNN Training Placement" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">JSA 2027</div><img src='images/jsa2027.png' alt="TVSim" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[TVSim: An Event-Driven Simulator for Text-to-Video Diffusion Transformer Inference Accelerators](https://doi.org/10.1016/j.sysarc.2026.104090)
+
+**Yunhao Ma**, Shijie Liu, Boyang Ma, Xiang Li, Wanting Wen, Wanyi Jia, Yonghong Tian, Huihui Zhou, Fengwei An
+
+**Journal of Systems Architecture (JSA)**, vol. 182, 2027.
+
+- This paper presents TVSim, an event-driven cycle-level simulator for text-to-video diffusion transformer inference accelerators. It models compute, DMA, SRAM, and external-memory contention under a uniform Accepted/Retry contract, supports branch-local Cache-DiT feature reuse and deterministic replay, and is validated against SCALE-Sim, Ramulator, CACTI, FPGA board measurements (1.97% MAPE), and 1000-step RTL replay.
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">JSA (under review)</div><img src='images/vest.png' alt="VeST" width="100%"></div></div>
+<div class='paper-box-text' markdown="1">
+
+[VeST: A Thermal-Aware Simulation Framework for Vertical Design Space Exploration of 3D Memory-Stacked Edge Accelerators](#)
+
+**Yunhao Ma**, Yanyu Lin, Xueke Zhu, Wanyi Jia, Wanting Wen, Boyang Ma, Xiang Li, Yonghong Tian, Huihui Zhou, Fengwei An
+
+(under review) **Journal of Systems Architecture**, 2026.
+
+- This paper proposes VeST, a thermal-aware simulation and vertical design space exploration framework for 3D memory-stacked edge accelerators with prefill/decode-disaggregated cores. It models local-memory and vertical-link contention, groups decode across concurrent streams to share weight transfers, and uses power traces to guide core placement under area and temperature limits.
+
+</div>
+</div>
+
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ISCAS 2027</div><img src='images/iscas2027.png' alt="Many-Core SNN Training Placement" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Communication-Aware Placement Optimization for Many-Core SNN Training via Graph-based Reinforcement Learning](#)
 
 **Yunhao Ma**, Wanting Wen, Yanyu Lin, Wenjie Lin, Wenxiang Cheng, Boyang Ma, Xiang Li, Wanyi Jia, Zhengyu Ma, Fengwei An, Xueke Zhu, Yonghong Tian, Huihui Zhou
 
-(under review) **IEEE International Symposium on Embedded Multicore/Many-core Systems-on-Chip**, 2026.
+(poster) **IEEE International Symposium on Circuits and Systems**, 2027.
 
 - This paper optimizes logical-to-physical placement for many-core SNN training systems using graph-based reinforcement learning to reduce NoC communication cost, hop distance, and traffic hotspots.
 
@@ -191,10 +221,19 @@ Ke Li, Xiwei Fang , **Yunhao Ma**, Wenyue Zhang , Pingcheng Dong, Zhuoyu Chen , 
 
 # 🔬 Research Projects
 
-## NPU Sparse Attention Operator Optimization
-- *2026.03 - Present*
-- Optimizing sparse attention operators for large-model inference on Huawei Ascend NPUs.
-- Research topics include block-sparse attention, selected attention, sparse index layout, irregular KV access, load balancing, and hardware-aware scheduling.
+## TVSim: Event-Driven Cycle-Level Simulation for Video Generation Accelerators
+- *2026.05-present*
+- Built an event-driven cycle-level simulator for text-to-video diffusion transformer (DiT) inference accelerators, separating an immutable workload version representation from dynamic execution state.
+- Modeled compute, DMA, SRAM, and external-memory contention under a uniform Accepted/Retry contract, preserving branch-local Cache-DiT feature reuse and deterministic replay.
+- Calibrated tensor, DRAM, and on-chip memory timing against SCALE-Sim, Ramulator, and CACTI, and validated the full-event replay against FPGA board measurements (1.97% MAPE) and 1000-step RTL differential replay (0.041% error).
+- Evaluated 3D high-bandwidth flash (HBF) weight placement for co-residing Wan2.1-1.3B and 14B models on a modeled 7 nm ASIC.
+
+## VeST: Thermal-Aware Simulation and DSE for 3D Memory-Stacked Edge Accelerators
+- *2026*
+- Developed a thermal-aware simulation and vertical design space exploration framework for LLM inference accelerators with 3D DRAM stacking and prefill/decode-disaggregated cores.
+- Modeled local-memory and vertical-link contention, and grouped decode across concurrent streams to share weight transfers.
+- Used power traces to evaluate core placement and prune designs exceeding area and temperature limits.
+- Compared simulated throughput, TTFT, TPOT, and energy per output token against GPU measurements with vLLM.
 
 ## Spiking Transformer Training Accelerator and Simulator
 - *2024.12 - 2026.02*
@@ -232,10 +271,12 @@ Ke Li, Xiwei Fang , **Yunhao Ma**, Wenyue Zhang , Pingcheng Dong, Zhuoyu Chen , 
 # 💻 Technical Skills
 
 - **Hardware Design**: RTL design, Verilog, FPGA, HLS, ASIC flow, DC synthesis, APR, STA, LVS/DRC.
-- **AI Computing Systems**: AI accelerator architecture, SNN training, Spiking Transformer, sparse attention, NPU operator optimization.
-- **Modeling and Simulation**: Energy modeling, dataflow simulation, memory hierarchy analysis, CACTI, Vivado/Vitis HLS, Synopsys, Calibre.
+- **AI Computing Systems**: AI accelerator architecture, cycle-level performance modeling, diffusion transformer and LLM inference acceleration, design space exploration, SNN training, Spiking Transformer.
+- **Modeling and Simulation**: Event-driven and energy modeling, dataflow simulation, memory hierarchy analysis, SCALE-Sim, Ramulator, CACTI, vLLM, Vivado/Vitis HLS, Synopsys, Calibre.
 - **Programming**: Python, C/C++, Verilog, HLS C/C++, shell scripting.
 
 # 🏠 Internships
 
+- *2026.12 - Present*, ByteDance, Shenzen, China, AI Chip Hardware Accelerator Toolchain Software Intern.
+- *2026.06 - 2026.10*, Reexen Technology, Shenzhen, China, AI Chip Architecture and Performance Optimization Intern.
 - 2023.05 - 2023.08, future vison, China.
